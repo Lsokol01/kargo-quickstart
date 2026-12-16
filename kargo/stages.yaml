@@ -16,7 +16,7 @@ spec:
       - name: gitRepo
         value: https://github.com/Lsokol01/kargo-quickstart
       - name: imageRepo
-        value: ghcr.io/Lsokol01/guestbook
+        value: ghcr.io/lsokol01/guestbook
       steps:
       - uses: git-clone
         config:
@@ -77,7 +77,7 @@ spec:
       - name: gitRepo
         value: https://github.com/Lsokol01/kargo-quickstart
       - name: imageRepo
-        value: ghcr.io/Lsokol01/guestbook
+        value: ghcr.io/lsokol01/guestbook
       steps:
       - uses: git-clone
         config:
@@ -138,7 +138,7 @@ spec:
       - name: gitRepo
         value: https://github.com/Lsokol01/kargo-quickstart
       - name: imageRepo
-        value: ghcr.io/Lsokol01/guestbook
+        value: ghcr.io/lsokol01/guestbook
       steps:
       - uses: git-clone
         config:

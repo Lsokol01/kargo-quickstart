@@ -7,6 +7,6 @@ resources:
 namespace: guestbook-simple-staging
 
 images:
-- name: ghcr.io/Lsokol01/guestbook
-  newName: ghcr.io/Lsokol01/guestbook
+- name: ghcr.io/lsokol01/guestbook
+  newName: ghcr.io/lsokol01/guestbook
   newTag: v0.0.1

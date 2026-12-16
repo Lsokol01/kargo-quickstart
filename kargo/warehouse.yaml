@@ -6,5 +6,5 @@ metadata:
 spec:
   subscriptions:
   - image:
-      repoURL: ghcr.io/Lsokol01/guestbook
+      repoURL: ghcr.io/lsokol01/guestbook
       discoveryLimit: 5
